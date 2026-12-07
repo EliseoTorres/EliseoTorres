@@ -16,6 +16,8 @@ Construyo sistemas backend escalables, seguros y de alto rendimiento, APIs REST 
 ### Contacto y Servicios Freelance
 - ¿Buscas desarrollo backend a medida o integraciones de API? Revisa mis servicios en **Fiverr** (https://www.fiverr.com/chaarix) o explora mis repositorios más abajo.
 
+- Enviame un mensaje directo: 1eliseotorres2007@gmail.com
+
 ---
 ---
 
@@ -38,4 +40,6 @@ I build scalable, secure, and high-performance backend systems, REST APIs, and d
 
 ### Contact & Freelance
 - Looking for custom backend development or API integrations? Check out my services on **Fiverr** (https://www.fiverr.com/chaarix) or explore my repositories below.
+
+- Send me a direct message: 1eliseotorres2007@gmail.com
   
